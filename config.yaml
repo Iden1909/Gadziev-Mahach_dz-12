@@ -1,0 +1,23 @@
+# Настройки, вынесенные из кода (Блок Б задания повышенной сложности).
+# Пороговые значения и пути можно переопределить аргументами командной
+# строки (см. python3 threat_monitor.py --help).
+
+log_file: suricata_eve.json
+report_json: threat_report.json
+report_csv: threat_report.csv
+chart_file: threat_report_chart.png
+risk_chart_file: threat_report_risk_levels.png
+
+# события Suricata с severity <= этого порога считаются опасными
+# (в Suricata меньшее число = более высокая серьёзность)
+high_severity_threshold: 2
+
+# IP с числом событий выше порога считается подозрительным по трафику
+suspicious_request_threshold: 20
+
+# порог CVSS-балла ПО, после которого уязвимость считается значимой
+# при построении общего отчёта (используется в фильтрации/оформлении)
+cvss_threshold: 7.0
+
+# формат отчёта по умолчанию: json, csv или both
+report_format: both

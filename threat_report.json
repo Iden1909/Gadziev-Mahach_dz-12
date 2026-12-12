@@ -1,0 +1,55 @@
+{
+  "suspicious_ips": [
+    {
+      "ip": "185.220.101.7",
+      "event_count": 40,
+      "reputation_source": "simulated",
+      "malicious_votes": 2,
+      "suspicious_votes": 4,
+      "is_malicious": false,
+      "service": "Apache Tomcat 9.0.30",
+      "vuln_source": "simulated",
+      "max_cvss": 7.2,
+      "top_cve": "CVE-2024-17135",
+      "risk_score": 5.6,
+      "risk_level": "средний"
+    },
+    {
+      "ip": "103.75.201.4",
+      "event_count": 40,
+      "reputation_source": "simulated",
+      "malicious_votes": 9,
+      "suspicious_votes": 1,
+      "is_malicious": true,
+      "service": "Apache httpd 2.4.49",
+      "vuln_source": "simulated",
+      "max_cvss": 5.2,
+      "top_cve": "CVE-2018-17963",
+      "risk_score": 6.1,
+      "risk_level": "высокий"
+    },
+    {
+      "ip": "45.153.160.2",
+      "event_count": 40,
+      "reputation_source": "simulated",
+      "malicious_votes": 14,
+      "suspicious_votes": 4,
+      "is_malicious": true,
+      "service": "MySQL 5.5.60",
+      "vuln_source": "simulated",
+      "max_cvss": 9.0,
+      "top_cve": "CVE-2019-15175",
+      "risk_score": 9.1,
+      "risk_level": "критический"
+    }
+  ],
+  "high_severity_event_count": 210,
+  "high_severity_signatures": {
+    "ET SCAN Nmap Scripting Engine User-Agent Detected": 38,
+    "ET WEB_SERVER Possible XSS Attempt in URI": 37,
+    "ET POLICY Suspicious DNS Query to .top TLD": 37,
+    "ET INFO Executable Download from dotted-quad Host": 37,
+    "ET SCAN Potential SSH Scan": 35,
+    "ET POLICY SSH session in progress on Unusual Port": 26
+  }
+}

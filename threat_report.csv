@@ -1,0 +1,4 @@
+ip,event_count,reputation_source,malicious_votes,suspicious_votes,is_malicious,service,vuln_source,max_cvss,top_cve,risk_score,risk_level
+185.220.101.7,40,simulated,2,4,False,Apache Tomcat 9.0.30,simulated,7.2,CVE-2024-17135,5.6,средний
+103.75.201.4,40,simulated,9,1,True,Apache httpd 2.4.49,simulated,5.2,CVE-2018-17963,6.1,высокий
+45.153.160.2,40,simulated,14,4,True,MySQL 5.5.60,simulated,9.0,CVE-2019-15175,9.1,критический
